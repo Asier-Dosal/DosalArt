@@ -98,7 +98,6 @@ La aplicación genera un PDF completo que incluye:
 - Overlay de rejilla para visualizar la división de cubos
 - Contador de cubos necesarios por color
 - Exportación a PDF con guía de montaje completa
-- Versión web (PWA) instalable en móvil
 
 ---
 
@@ -116,7 +115,7 @@ La aplicación genera un PDF completo que incluye:
 
 ## Tecnologías utilizadas
 
-`Python` · `Pillow` · `ReportLab` · `CustomTkinter` · `JavaScript` · `jsPDF` · `PWA`
+`Python` · `Pillow` · `ReportLab` · `CustomTkinter` · `JavaScript` · `jsPDF`
 
 ---
 
